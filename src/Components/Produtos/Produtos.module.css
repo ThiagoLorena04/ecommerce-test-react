@@ -1,0 +1,16 @@
+.produtos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+}
+
+.nome{
+    margin: .5rem 0;
+    font-size: 2rem;
+}
+
+.imgProds{
+    width: 35vw;
+    height: 30vh;
+    border-radius: 10px;
+}
